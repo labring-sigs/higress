@@ -455,6 +455,9 @@ gateway:
   env: {}
   httpPort: 80
   httpsPort: 443
+  # -- Expose httpPort and httpsPort on every node through hostPort, with the gateway in the
+  # pod network. Requires gateway.kind set to DaemonSet and a CNI that supports hostPort.
+  hostPorts: false
   hostNetwork: false
 
   # -- Labels to apply to all resources
